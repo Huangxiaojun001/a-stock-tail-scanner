@@ -1,0 +1,204 @@
+{
+  "scan_time": "2026-12-15T10:41:34.862072",
+  "date": "2026-12-15",
+  "time_tag": "1041",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600223",
+      "name": "福瑞达",
+      "gain_pct": 4.4,
+      "volume_ratio": 12.7,
+      "turnover": 7.73,
+      "float_mv_yi": 65.06,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能3.81x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=5.61/MA10=5.51/MA20=5.37"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价48min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "600360",
+      "name": "华微电子",
+      "gain_pct": 4.02,
+      "volume_ratio": 2.2,
+      "turnover": 5.73,
+      "float_mv_yi": 99.49,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.66x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=9.68/MA10=9.47/MA20=9.11"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价10min/跑赢大盘59%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603203",
+      "name": "快克智能",
+      "gain_pct": 4.2,
+      "volume_ratio": 4.29,
+      "turnover": 6.59,
+      "float_mv_yi": 127.98,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.29x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=38.14/MA10=36.48/MA20=33.76"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价23min/跑赢大盘80%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停4次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "603598",
+      "name": "引力传媒",
+      "gain_pct": 3.48,
+      "volume_ratio": 3.62,
+      "turnover": 6.55,
+      "float_mv_yi": 50.66,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.09x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=18.05/MA10=18.12/MA20=18.21"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价41min/跑赢大盘49%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603915",
+      "name": "国茂股份",
+      "gain_pct": 3.24,
+      "volume_ratio": 5.53,
+      "turnover": 6.25,
+      "float_mv_yi": 119.31,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.66x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.56/MA10=14.55/MA20=13.85"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价62min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "605011",
+      "name": "杭州热电",
+      "gain_pct": 3.42,
+      "volume_ratio": 10.66,
+      "turnover": 7.38,
+      "float_mv_yi": 72.66,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能3.20x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.39/MA10=14.89/MA20=14.65"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价56min/跑赢大盘86%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "301413",
+      "name": "安培龙",
+      "gain_pct": 3.92,
+      "volume_ratio": 1.36,
+      "turnover": 6.58,
+      "float_mv_yi": 73.01,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.41x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=94.02/MA10=92.87/MA20=86.77"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价30min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    }
+  ]
+}
