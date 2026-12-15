@@ -1,0 +1,237 @@
+{
+  "scan_time": "2026-12-15T10:50:59.665280",
+  "date": "2026-12-15",
+  "time_tag": "1050",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600360",
+      "name": "华微电子",
+      "gain_pct": 3.41,
+      "volume_ratio": 2.03,
+      "turnover": 6.04,
+      "float_mv_yi": 98.91,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.69x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=9.68/MA10=9.47/MA20=9.11"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价10min/跑赢大盘64%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603598",
+      "name": "引力传媒",
+      "gain_pct": 3.42,
+      "volume_ratio": 3.39,
+      "turnover": 6.97,
+      "float_mv_yi": 50.64,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能1.16x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=18.05/MA10=18.12/MA20=18.21"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价41min/跑赢大盘54%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "603915",
+      "name": "国茂股份",
+      "gain_pct": 4.72,
+      "volume_ratio": 5.22,
+      "turnover": 6.73,
+      "float_mv_yi": 121.02,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.78x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.56/MA10=14.55/MA20=13.85"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价66min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "605011",
+      "name": "杭州热电",
+      "gain_pct": 3.3,
+      "volume_ratio": 9.66,
+      "turnover": 7.61,
+      "float_mv_yi": 72.58,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能3.30x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.39/MA10=14.89/MA20=14.65"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价66min/跑赢大盘77%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "002931",
+      "name": "锋龙股份",
+      "gain_pct": 4.4,
+      "volume_ratio": 2.83,
+      "turnover": 8.2,
+      "float_mv_yi": 100.46,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.97x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=46.87/MA10=47.42/MA20=46.52"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价16min/跑赢大盘78%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "300528",
+      "name": "幸福蓝海",
+      "gain_pct": 3.8,
+      "volume_ratio": 2.24,
+      "turnover": 5.14,
+      "float_mv_yi": 53.95,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.77x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=13.81/MA10=13.78/MA20=13.84"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价49min/跑赢大盘35%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "301252",
+      "name": "同星科技",
+      "gain_pct": 4.35,
+      "volume_ratio": 1.78,
+      "turnover": 6.41,
+      "float_mv_yi": 73.41,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.61x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=49.95/MA10=46.14/MA20=42.15"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价51min/跑赢大盘5%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停3次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "301487",
+      "name": "盟固利",
+      "gain_pct": 5.0,
+      "volume_ratio": 4.09,
+      "turnover": 5.03,
+      "float_mv_yi": 77.26,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.40x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=16.07/MA10=16.39/MA20=16.54"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价9min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
