@@ -1,0 +1,320 @@
+{
+  "scan_time": "2026-12-16T10:38:54.098905",
+  "date": "2026-12-16",
+  "time_tag": "1038",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600592",
+      "name": "龙溪股份",
+      "gain_pct": 3.26,
+      "volume_ratio": 4.23,
+      "turnover": 5.64,
+      "float_mv_yi": 63.29,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.23x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=14.97/MA10=14.53/MA20=14.15"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价21min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "603686",
+      "name": "福龙马",
+      "gain_pct": 4.58,
+      "volume_ratio": 6.56,
+      "turnover": 6.36,
+      "float_mv_yi": 54.96,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.91x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=12.61/MA10=12.57/MA20=12.05"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价33min/跑赢大盘49%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "688489",
+      "name": "三未信安",
+      "gain_pct": 4.23,
+      "volume_ratio": 1.74,
+      "turnover": 5.15,
+      "float_mv_yi": 69.63,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.51x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=44.99/MA10=44.12/MA20=33.30"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价4min/跑赢大盘87%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停3次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "688678",
+      "name": "福立旺",
+      "gain_pct": 4.21,
+      "volume_ratio": 5.56,
+      "turnover": 8.79,
+      "float_mv_yi": 77.84,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.62x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=17.64/MA10=17.50/MA20=17.05"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价58min/跑赢大盘72%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002979",
+      "name": "雷赛智能",
+      "gain_pct": 4.55,
+      "volume_ratio": 3.27,
+      "turnover": 5.96,
+      "float_mv_yi": 124.74,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.95x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=51.49/MA10=50.30/MA20=48.01"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价11min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停2次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "003033",
+      "name": "征和工业",
+      "gain_pct": 3.22,
+      "volume_ratio": 2.52,
+      "turnover": 5.33,
+      "float_mv_yi": 73.2,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.73x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=85.92/MA10=81.05/MA20=72.70"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价29min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停4次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    },
+    {
+      "code": "003040",
+      "name": "楚天龙",
+      "gain_pct": 3.39,
+      "volume_ratio": 2.02,
+      "turnover": 9.85,
+      "float_mv_yi": 54.37,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.59x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=13.24/MA10=13.59/MA20=12.38"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价17min/跑赢大盘68%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停3次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "300300",
+      "name": "海峡创新",
+      "gain_pct": 3.04,
+      "volume_ratio": 1.64,
+      "turnover": 8.04,
+      "float_mv_yi": 58.68,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.48x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=8.89/MA10=8.53/MA20=8.40"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价57min/跑赢大盘87%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300674",
+      "name": "宇信科技",
+      "gain_pct": 4.75,
+      "volume_ratio": 3.36,
+      "turnover": 6.06,
+      "float_mv_yi": 114.77,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.98x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.72/MA10=15.25/MA20=14.19"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价37min/跑赢大盘85%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300913",
+      "name": "兆龙互连",
+      "gain_pct": 4.65,
+      "volume_ratio": 4.28,
+      "turnover": 5.19,
+      "float_mv_yi": 97.13,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.25x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=30.45/MA10=30.05/MA20=29.22"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价12min/跑赢大盘80%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "301252",
+      "name": "同星科技",
+      "gain_pct": 3.18,
+      "volume_ratio": 2.04,
+      "turnover": 6.42,
+      "float_mv_yi": 75.25,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能0.60x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=51.86/MA10=47.09/MA20=43.04"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价28min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停3次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑦"
+      ]
+    }
+  ]
+}
