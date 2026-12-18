@@ -1,0 +1,153 @@
+{
+  "scan_time": "2026-12-18T21:26:45.227920",
+  "date": "2026-12-18",
+  "time_tag": "2126",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "688049",
+      "name": "炬芯科技",
+      "gain_pct": 3.18,
+      "volume_ratio": 1.83,
+      "turnover": 9.74,
+      "float_mv_yi": 85.17,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.45x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=44.43/MA10=42.63/MA20=42.56"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价210min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "688068",
+      "name": "热景生物",
+      "gain_pct": 3.56,
+      "volume_ratio": 3.2,
+      "turnover": 7.39,
+      "float_mv_yi": 56.06,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.25x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=58.32/MA10=58.06/MA20=58.51"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价195min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "000815",
+      "name": "美利云",
+      "gain_pct": 4.86,
+      "volume_ratio": 2.23,
+      "turnover": 9.79,
+      "float_mv_yi": 100.47,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.85x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=13.97/MA10=14.09/MA20=14.52"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价56min/跑赢大盘74%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "000859",
+      "name": "国风新材",
+      "gain_pct": 5.0,
+      "volume_ratio": 3.35,
+      "turnover": 5.73,
+      "float_mv_yi": 69.61,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.37x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=7.51/MA10=7.57/MA20=7.69"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价233min/跑赢大盘88%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑦"
+      ]
+    },
+    {
+      "code": "301398",
+      "name": "星源卓镁",
+      "gain_pct": 3.36,
+      "volume_ratio": 2.51,
+      "turnover": 6.99,
+      "float_mv_yi": 50.44,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.90x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=43.81/MA10=43.68/MA20=42.66"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价206min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
