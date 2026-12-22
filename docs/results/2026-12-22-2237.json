@@ -1,0 +1,232 @@
+{
+  "scan_time": "2026-12-22T22:37:07.787185",
+  "date": "2026-12-22",
+  "time_tag": "2237",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "600259",
+      "name": "中稀有色",
+      "gain_pct": 4.11,
+      "volume_ratio": 2.28,
+      "turnover": 6.47,
+      "float_mv_yi": 197.52,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.97x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=56.50/MA10=55.42/MA20=54.02"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价83min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "600468",
+      "name": "百利电气",
+      "gain_pct": 3.45,
+      "volume_ratio": 1.75,
+      "turnover": 7.36,
+      "float_mv_yi": 65.16,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.34x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=5.69/MA10=5.46/MA20=5.22"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价29min/跑赢大盘77%"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "603809",
+      "name": "豪能股份",
+      "gain_pct": 3.56,
+      "volume_ratio": 1.17,
+      "turnover": 7.02,
+      "float_mv_yi": 93.69,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.33x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=9.63/MA10=9.16/MA20=8.64"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价167min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑦"
+      ]
+    },
+    {
+      "code": "688577",
+      "name": "浙海德曼",
+      "gain_pct": 4.49,
+      "volume_ratio": 1.81,
+      "turnover": 5.57,
+      "float_mv_yi": 83.72,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.50x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=47.75/MA10=44.35/MA20=39.90"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价248min/跑赢大盘60%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "002289",
+      "name": "宇顺电子",
+      "gain_pct": 3.71,
+      "volume_ratio": 4.92,
+      "turnover": 5.75,
+      "float_mv_yi": 65.97,
+      "rule_5": {
+        "pass": false,
+        "msg": "量能2.77x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=25.48/MA10=27.11/MA20=28.81"
+      },
+      "rule_7": {
+        "pass": true,
+        "msg": "守均价/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑤",
+        "⑥",
+        "⑧"
+      ]
+    },
+    {
+      "code": "300783",
+      "name": "三只松鼠",
+      "gain_pct": 3.1,
+      "volume_ratio": 1.54,
+      "turnover": 5.43,
+      "float_mv_yi": 52.27,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.49x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=18.14/MA10=18.45/MA20=18.01"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价24min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "301216",
+      "name": "万凯新材",
+      "gain_pct": 4.55,
+      "volume_ratio": 1.53,
+      "turnover": 6.26,
+      "float_mv_yi": 87.63,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.28x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=15.23/MA10=14.38/MA20=13.89"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价232min/强于大盘"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    },
+    {
+      "code": "301398",
+      "name": "星源卓镁",
+      "gain_pct": 4.38,
+      "volume_ratio": 2.17,
+      "turnover": 9.67,
+      "float_mv_yi": 54.68,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.64x"
+      },
+      "rule_6": {
+        "pass": true,
+        "msg": "MA5=46.26/MA10=45.04/MA20=43.53"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价129min/跑赢大盘49%"
+      },
+      "rule_8": {
+        "pass": false,
+        "msg": "20日实体涨停0次"
+      },
+      "fail_at": [
+        "⑦",
+        "⑧"
+      ]
+    }
+  ]
+}
