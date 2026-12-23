@@ -1,0 +1,37 @@
+{
+  "scan_time": "2026-12-23T22:25:27.065004",
+  "date": "2026-12-23",
+  "time_tag": "2225",
+  "count": 0,
+  "results": [],
+  "diagnostics": [
+    {
+      "code": "603078",
+      "name": "江化微",
+      "gain_pct": 4.33,
+      "volume_ratio": 2.23,
+      "turnover": 9.45,
+      "float_mv_yi": 100.27,
+      "rule_5": {
+        "pass": true,
+        "msg": "量能1.97x"
+      },
+      "rule_6": {
+        "pass": false,
+        "msg": "MA5=25.51/MA10=25.84/MA20=27.44"
+      },
+      "rule_7": {
+        "pass": false,
+        "msg": "破均价115min/强于大盘"
+      },
+      "rule_8": {
+        "pass": true,
+        "msg": "20日实体涨停1次"
+      },
+      "fail_at": [
+        "⑥",
+        "⑦"
+      ]
+    }
+  ]
+}
