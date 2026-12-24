@@ -32,6 +32,7 @@ jobs:
         run: python run.py
         env:
           TZ: Asia/Shanghai
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
 
       - name: Commit results
         run: |
